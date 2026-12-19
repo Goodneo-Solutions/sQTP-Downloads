@@ -67,3 +67,44 @@ Use the same transport at both ends. Native uses UDP. TCP and QUIC are
 also available by specifying tcp or quic. Keep a backup before updating
 valuable files. A first download without a reusable base may need the
 entire file.
+
+## Command-line downloader and repair
+
+The same sqtp executable includes both commands. In this example the
+origin serves the file and its signed .sqi sidecar with HTTP byte ranges.
+Replace the sample URL and use the verified publisher certificate and
+minimum version for the actual file.
+
+```sh
+sqtp download https://example.org/map.bin --output=map.bin --peer=publisher.der --max=1073741824 --min-version=20 --reuse=old.bin
+sqtp repair https://example.org/map.bin --output=map.bin --peer=publisher.der --max=1073741824 --min-version=20
+```
+
+Full downloads require explicit consent. GitHub release links redirect,
+so use your browser to fetch these ZIPs and .sqi files. This preview
+refuses redirects in the HTTP delta engine. It does not make GitHub an
+incremental origin.
+
+## Multi-device receiver
+
+The command-line server is included. The following Unix example binds
+only to loopback. Start in an empty private directory, with sqtp on PATH.
+
+```sh
+umask 077
+sqtp init service
+sqtp init client
+mkdir -p slots/client
+cp client/cert.der slots/client/peer.der
+printf 'sync\n' > slots/client/policy
+touch slots/client/data
+sqtp serve 127.0.0.1:8704 service slots 1073741824 --capacity=32 --cache-bytes=67108864
+```
+
+From another terminal in the same directory, send a small test file.
+
+```sh
+printf 'sample\n' > source
+sqtp n-sync-send 127.0.0.1:8704 client service/cert.der source
+cmp source slots/client/data
+```
