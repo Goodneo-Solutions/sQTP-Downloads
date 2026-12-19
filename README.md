@@ -5,6 +5,19 @@ command-line tools and verification files. It contains no SDK or protocol source
 
 [Browse all releases](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases) · [sQTP on Superroute](https://superroute.ca/sqtp) · [Download Center](https://admin.superroute.ca/download#sqtp)
 
+## Components
+
+| Tool | Package | Status |
+|---|---|---|
+| sQTP CLI | [0.2.0](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-v0.2.0) | Developer preview |
+| Command-line downloader and repair | [sqtp download and sqtp repair](GUIDE.md#command-line-downloader-and-repair) | Included in sQTP CLI |
+| Multi-device server | [sqtp serve](GUIDE.md#multi-device-receiver) | Included in sQTP CLI |
+| sQTP Indexer | [0.1.0](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-indexer-v0.1.0) | Developer preview |
+| SuperDownload desktop and CLI | In development | No public build yet |
+| Caddy and Nginx plugins | Planned | No public build yet |
+
+[CLI guide](GUIDE.md) · [Indexer guide](INDEXER.md) · [Machine-readable catalog](catalog.json)
+
 ## Choose a build
 
 | System | Processor | File suffix |
@@ -14,6 +27,14 @@ command-line tools and verification files. It contains no SDK or protocol source
 | macOS | Intel | macos-x64.zip |
 | Linux | Intel or AMD 64-bit | linux-x64.zip |
 | Linux | ARM 64-bit | linux-arm64.zip |
+
+| Platform | sQTP CLI 0.2.0 | Indexer 0.1.0 |
+|---|---|---|
+| macos-arm64 | [ZIP · 6.17 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.0/sqtp-0.2.0-macos-arm64.zip) | [ZIP · 2.37 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.0/sqtp-indexer-0.1.0-macos-arm64.zip) |
+| macos-x64 | [ZIP · 6.53 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.0/sqtp-0.2.0-macos-x64.zip) | [ZIP · 2.55 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.0/sqtp-indexer-0.1.0-macos-x64.zip) |
+| linux-x64 | [ZIP · 6.84 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.0/sqtp-0.2.0-linux-x64.zip) | [ZIP · 2.88 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.0/sqtp-indexer-0.1.0-linux-x64.zip) |
+| linux-arm64 | [ZIP · 6.79 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.0/sqtp-0.2.0-linux-arm64.zip) | [ZIP · 2.51 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.0/sqtp-indexer-0.1.0-linux-arm64.zip) |
+| windows-x64 | [ZIP · 5.68 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.0/sqtp-0.2.0-windows-x64.zip) | [ZIP · 2.44 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.0/sqtp-indexer-0.1.0-windows-x64.zip) |
 
 Use the named ZIP under **Assets**. GitHub's automatic source archives contain
 only this download repository. A release marked **Pre-release** is for
@@ -34,6 +55,9 @@ A matching checksum detects accidental changes. For publisher verification,
 use an independently trusted copy of the publisher certificate and the
 corresponding signed .sqi file. Do not import certificates from an unverified
 download as a new trust anchor.
+
+[Publisher certificate](publisher.der) · SHA3-256
+`9c0cd6c0024ae993079c1c358cee0bb7fef16fdd34b66580c0d3096798652bc3`
 
 ## 中文
 

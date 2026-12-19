@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "products": [
+    {
+      "id": "sqtp",
+      "version": "0.2.0",
+      "channel": "preview",
+      "tag": "sqtp-v0.2.0",
+      "sequence": 2026121901,
+      "files": [
+        {
+          "name": "sqtp-0.2.0-macos-arm64.zip",
+          "platform": "macos-arm64",
+          "bytes": 6464699,
+          "sha256": "3ca696e481b6a7274af53275dd7df09c48cc3f5e9bc5475a12aae6e867b2fcf5",
+          "binary_sha256": "4e55533b1221cb67ac6e133a2ef5175f293060bf875dc132851e7d7fbd8664b2",
+          "index_sha256": "a39260854339cf6557132b7ebc3df42af1e36ecf1ae8df5a2a51a141e72dbdae",
+          "root": "6a1fce9e6c737a3bf44d99cdabdf525cd867b91904e6eecf1748e428a44b0bda"
+        },
+        {
+          "name": "sqtp-0.2.0-macos-x64.zip",
+          "platform": "macos-x64",
+          "bytes": 6842557,
+          "sha256": "03a4a94ba98f0739b0033058eaa3cfe0fffe97364622a84d2d21cbbcdee5f04f",
+          "binary_sha256": "5d7b503e1a00547188118c6c7e906a94945baa3757912a2b5e2be571bca622cf",
+          "index_sha256": "7e3e31b61c942d2799a727458f75be25661dec5689bdc43cc746540d3d1ae028",
+          "root": "efec639480b1b3f41dabf9187f41e0cbbb3919cbb8392da97038af2e6ad02c75"
+        },
+        {
+          "name": "sqtp-0.2.0-linux-x64.zip",
+          "platform": "linux-x64",
+          "bytes": 7171922,
+          "sha256": "cc8109cf571b0f75db432e302ab2e925250a1c8bb34c0145f95a9a45747f18f4",
+          "binary_sha256": "3fa5e2f653d2e9ebc834637ccf73539bf08b5eeb91753c7d973960db3dcee143",
+          "index_sha256": "1396b77e7abd434bcee5bfaaef90baf9715570d03d52b0b4b1d399f1f4325372",
+          "root": "1ba833e615bf2d26c34e243ecdbcb1d1e45d6510c2dd40d804d020cf8acaf45a"
+        },
+        {
+          "name": "sqtp-0.2.0-linux-arm64.zip",
+          "platform": "linux-arm64",
+          "bytes": 7120219,
+          "sha256": "bab000a8e846b7dea18aa6736da4b7071ac91afeacf5818ea4dbc0f6fdad2c50",
+          "binary_sha256": "4de6b365c1d68f85991611c85d600a3205f414aa8483b5a794a5366d34274e00",
+          "index_sha256": "19c628672748f954dc2ce132cc6cf17b6b7fc5df6e64ea94e77416637248886f",
+          "root": "cce09d4b1f626b5759be4dcdc112c2e3fa7d77355c2dc052261aff2bd6aa7ec1"
+        },
+        {
+          "name": "sqtp-0.2.0-windows-x64.zip",
+          "platform": "windows-x64",
+          "bytes": 5955789,
+          "sha256": "290c53165fde63cdbe22fdf2f61142a44e3dc460a25b927ed6c6969ab1f56be2",
+          "binary_sha256": "bf222071c5976941cab8892a1656f455098a428b471a3e8da0899f1564ca2ce4",
+          "index_sha256": "9c347a5f4ba20a27a5e59d085c782c7dddfb5c9144d4fee6f67aed72e24b3314",
+          "root": "a5c5d9031e839a8e8eb25cba51a472ea7c7b81cf67ca8af27a068eb058e9c72a"
+        }
+      ],
+      "publisher_sha3_256": "9c0cd6c0024ae993079c1c358cee0bb7fef16fdd34b66580c0d3096798652bc3",
+      "documents": {
+        "GUIDE.md": "bb447be0122e092545da25ca43bc89cd875ece6b337144db4914adc2515c61dd",
+        "TEST-RESULTS.md": "b80280fed3efaa1cc5999a72ff8bf205c18846d7e5841403b0472edd7f778762",
+        "publisher.der": "8f6c3a730506dc9c19f261c45c515e8ec13781419746d2242f44f1f3d1a767a8"
+      }
+    },
+    {
+      "id": "sqtp-indexer",
+      "version": "0.1.0",
+      "channel": "preview",
+      "tag": "sqtp-indexer-v0.1.0",
+      "sequence": 2026121902,
+      "files": [
+        {
+          "name": "sqtp-indexer-0.1.0-macos-arm64.zip",
+          "platform": "macos-arm64",
+          "bytes": 2484623,
+          "sha256": "4f33a650f337bd64c4a8e1cb393d03a455274ee22491cd16f08c2645f0a4c4e2",
+          "binary_sha256": "5e594065415faf1d9df82e171c52b979da5f7a82486cdcb61ee1a0db67db23d3",
+          "index_sha256": "70d1d674df942a64413ef8af32edbe8ba7ce705028b1a644267371aaeaea6e00",
+          "root": "611de814031f3f163068183317754969e6a464480220c477058a79da952a5930"
+        },
+        {
+          "name": "sqtp-indexer-0.1.0-macos-x64.zip",
+          "platform": "macos-x64",
+          "bytes": 2673452,
+          "sha256": "d101b3e0c3bf7e6aa39c9d6d610474f3550c5eb7c2c66c0642800979d597c099",
+          "binary_sha256": "85a48ce3a7136d57ac331ea2542b3451d2504db2ed77aac7a6ba9a1b10c0b56c",
+          "index_sha256": "cba3b1513e54f8d5c0a946c45f26e183fc9be00d9b1123bd15ccf688429a41eb",
+          "root": "f795aa0e150df8ce9ef6955254bfc273baaca883cd39e32e98b97b967c6a8f91"
+        },
+        {
+          "name": "sqtp-indexer-0.1.0-linux-x64.zip",
+          "platform": "linux-x64",
+          "bytes": 3022212,
+          "sha256": "83bb14b8b3be612db416c7fad3ec1b8a370418d0763322f57eb80f4a3c9aa214",
+          "binary_sha256": "95f12b5d457f6846711279594e2b2ac369a9f56caf029f1f0e63188ee2ca5f56",
+          "index_sha256": "1a5db95624676336278402b1807894dda087352c1a0ca46a31416282c5cc1911",
+          "root": "1ddb4fba75165208343ca5cd8674f32d90106fd3aeb1bb7290e387c69af38824"
+        },
+        {
+          "name": "sqtp-indexer-0.1.0-linux-arm64.zip",
+          "platform": "linux-arm64",
+          "bytes": 2636542,
+          "sha256": "f12e0a827137b99ff251fdc9ed75ae4922ce290ab99ddbc0dda2d3201ec3a583",
+          "binary_sha256": "6ecb947298e1f5d5792e8a621747c9ec8e467a20e9eb6ad9e7758528d89d2076",
+          "index_sha256": "7f2b8959eaec45e766642de7f9bc40f29894e8f19a1f5b28cf6b8ed5552bb327",
+          "root": "8f79d5b1154af54f840feb122ec5f5bc223d7cfe452f14957090901699325ab4"
+        },
+        {
+          "name": "sqtp-indexer-0.1.0-windows-x64.zip",
+          "platform": "windows-x64",
+          "bytes": 2561808,
+          "sha256": "c4d94c4c1371eb24f9c660399363af3f7e391b7847c6c9d158100437924fec31",
+          "binary_sha256": "b6eb318dcf4090d6538ba93eb608c394c978cb2738f36fb8abc352168480784a",
+          "index_sha256": "a7a402cac14bfcd4297b13f08ccf077d1e855a99578d2f8c935a24981a060252",
+          "root": "45359eb8c771810881540eaf2b8439c71f41541939b80539e0cc0ca659575e10"
+        }
+      ],
+      "publisher_sha3_256": "9c0cd6c0024ae993079c1c358cee0bb7fef16fdd34b66580c0d3096798652bc3",
+      "documents": {
+        "GUIDE.md": "546597d0ba7264a2c9b44195c94c2e04aedec6ba740c96481f761e8daf608cb7",
+        "TEST-RESULTS.md": "94a86d93a54fd58e9e77b6623f16e1a07eff94ea661f631840baacd1caeb5812",
+        "publisher.der": "8f6c3a730506dc9c19f261c45c515e8ec13781419746d2242f44f1f3d1a767a8"
+      }
+    }
+  ],
+  "planned": [
+    "SuperDownload",
+    "caddy-sqtp",
+    "nginx-sqtp"
+  ]
+}
