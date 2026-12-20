@@ -1,8 +1,14 @@
-# SuperDownload 0.1.7 · Native desktop rebuild (R2) · Developer preview
+# SuperDownload 0.1.8 · Desktop and CLI · Developer preview
 
-[Choose a platform](https://superroute.ca/sqtp?lang=en#superdownload) · [Release assets](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/superdownload-v0.1.7) · [Test coverage](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/superdownload-v0.1.7/TEST-RESULTS.md)
+[Choose a platform](https://superroute.ca/sqtp?lang=en#superdownload) · [Release assets](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/superdownload-v0.1.8) · [Test coverage](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/superdownload-v0.1.8/TEST-RESULTS.md)
 
-R2 keeps version 0.1.7. Use the new package and its matching signed index together. The desktop uses the operating system WebView and includes the Rust command-line client. Both clients use the pinned sQTP 0.2.0 executable and sqfetch. No Node.js installation is needed.
+The desktop restores eligible unfinished jobs on hold. Use Retry for interrupted tasks. Jobs containing credentials, special permissions or unsupported options may be excluded. Preserve the original archive to reuse content in future signed updates. Updates are saved for manual installation.
+
+The desktop CLI supports sqget check-release VERSION and sqget self-update VERSION --reuse ORIGINAL_ARCHIVE -o NEW_ARCHIVE for newer matching packages. The signed manifest is fetched separately. A full package transfer requires explicit permission. The verified index cache has a soft 512 MiB limit. Use sqget cache list --json and sqget cache trim BYTES --yes to inspect and trim it.
+
+Use your browser to download the 0.1.8 packages from GitHub. Automatic GitHub link recognition in this build uses a catalog of earlier releases. The browser extension is experimental and is not included.
+
+ Use the new package and its matching signed index together. The desktop uses the operating system WebView and includes the Rust command-line client. Both clients use the pinned sQTP 0.2.0 executable and sqfetch. No Node.js installation is needed.
 
 Choose **SuperDownload** for a desktop. It includes sqget. Expand **sqget** on the download page for a server or a terminal-only installation. Select one format per machine. Keep the extracted files together.
 
@@ -17,4 +23,6 @@ Check your package against the SHA-256 shown on the download page before opening
 
 [桌面版及移动端下载](https://superroute.ca/sqtp?lang=zh#superdownload) · [开放应用中心](https://open.superroute.ca/developer/sqtp?lang=chs#superdownload)
 
-0.1.7 R2 使用系统网页组件和 Rust 版 sqget。Windows 需要 WebView2，macOS 使用 WKWebView，Linux 需要 WebKitGTK 4.1。桌面版内置 sqget。服务器和只用终端的用户可展开独立命令行下载区。每台设备选择一种格式即可。下载后先核对 SHA-256，解压后保留同目录文件。Windows 选择 x64，macOS 按芯片选择版本。Linux 需要 glibc 2.38 或更高版本，命令行工具无需图形环境。Android 应用与命令行工具分开发布，均面向 ARM64。Android 命令行版支持直连及签名 HTTPS 下载与修复，具体参数见包内说明。
+0.1.8 使用系统网页组件和 Rust 版 sqget。Windows 需要 WebView2，macOS 使用 WKWebView，Linux 需要 WebKitGTK 4.1。桌面版内置 sqget。服务器和只用终端的用户可展开独立命令行下载区。每台设备选择一种格式即可。下载后先核对 SHA-256，解压后保留同目录文件。Windows 选择 x64，macOS 按芯片选择版本。Linux 需要 glibc 2.38 或更高版本，命令行工具无需图形环境。Android 应用与命令行工具分开发布，均面向 ARM64。Android 命令行版支持直连及签名 HTTPS 下载与修复，具体参数见包内说明。
+
+桌面端重启后会暂停恢复的队列，已中断的任务需手动重试。带凭据、临时授权等任务不会保存。保留原始安装包可供后续更新复用。签名更新包下载后需手动安装，全量传输默认关闭。本版请使用浏览器直接从 GitHub 下载安装包，浏览器扩展仍在测试。
