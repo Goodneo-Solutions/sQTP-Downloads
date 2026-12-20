@@ -14,7 +14,7 @@ command-line tools, SDK packages and verification files. The protocol core sourc
 | Multi-device server | [sqtp serve](GUIDE.md#multi-device-receiver) | Included in sQTP CLI |
 | sQTP Indexer | [0.1.0](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-indexer-v0.1.0) | Developer preview |
 | sQTP SDK | [0.1.1](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-sdk-v0.1.1) · [0.1.0](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-sdk-v0.1.0) · [Integration guide](SDK.md) · [Manifest](sdk-manifest.json) | Developer preview |
-| SuperDownload for Linux, macOS, Windows and Android | [0.2.0](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/superdownload-v0.2.0) · [Install](SUPERDOWNLOAD.md) | Developer preview |
+| SuperDownload for Linux, macOS, Windows and Android | [0.2.1](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/superdownload-v0.2.1) · [Install](SUPERDOWNLOAD.md) | Developer preview |
 | Caddy and Nginx plugins | Planned | No public build yet |
 
 [CLI guide](GUIDE.md) · [Indexer guide](INDEXER.md) · [Machine-readable catalog](catalog.json)
