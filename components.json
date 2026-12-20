@@ -62,81 +62,81 @@
   {
     "id": "gateway",
     "title": "sQTP Gateway",
-    "version": "0.1.1",
-    "requires": "sqi 0.1.0 + sqtp (sqget 0.2.1+)",
-    "tag": "sqtp-gateway-v0.1.1",
+    "version": "0.1.2",
+    "requires": "sqi 0.1.0 + sqtp (sqget 0.2.2)",
+    "tag": "sqtp-gateway-v0.1.2",
     "files": [
       {
-        "name": "sqtp-gateway-0.1.1-macos-arm64.zip",
+        "name": "sqtp-gateway-0.1.2-macos-arm64.zip",
         "platform": "macos-arm64",
-        "bytes": 39327317,
-        "sha256": "7cf26be84a6df18a48f38e9a172531c087ef11f2865d87e2611ea32de9b94c67"
+        "bytes": 39385849,
+        "sha256": "3e9d21a441376795fbdff9883268c0ab03e91bfbc2c842fb9f381d3fac743c03"
       },
       {
-        "name": "sqtp-gateway-0.1.1-macos-x64.zip",
+        "name": "sqtp-gateway-0.1.2-macos-x64.zip",
         "platform": "macos-x64",
-        "bytes": 41342769,
-        "sha256": "7d2de749f282ce4d57784ae9141c29ab94d6dadd55895ab0ac090e9ea692f1e1"
+        "bytes": 41397983,
+        "sha256": "d7cd925c85c6f207ab2133eb377f08f12b0715d1e0c4e70cd6ba3a3b32576aef"
       },
       {
-        "name": "sqtp-gateway-0.1.1-windows-x64.zip",
+        "name": "sqtp-gateway-0.1.2-windows-x64.zip",
         "platform": "windows-x64",
-        "bytes": 35757885,
-        "sha256": "2adc76130b5501a3956fa186a863148a65f51de94202cd67284617f4ca53cd57"
+        "bytes": 35812659,
+        "sha256": "e6a39e02987e1f05c5d1bbf4aff53eb3a8942b761364579ac5838f8aa40e2c48"
       },
       {
-        "name": "sqtp-gateway-0.1.1-linux-x64.zip",
+        "name": "sqtp-gateway-0.1.2-linux-x64.zip",
         "platform": "linux-x64",
-        "bytes": 49382112,
-        "sha256": "b37e5d17d2d5ecfdbd3b4767dc03eda636dc9676e5afc3f744340a00bde4af24"
+        "bytes": 49436001,
+        "sha256": "778ccda21213f9b5c4c5b0c3543f453e8bf4229a77f1099d388533ca7033b35d"
       },
       {
-        "name": "sqtp-gateway-0.1.1-linux-arm64.zip",
+        "name": "sqtp-gateway-0.1.2-linux-arm64.zip",
         "platform": "linux-arm64",
-        "bytes": 49246925,
-        "sha256": "b60e2b295e60e51e0e4107e7c761c72d468253fe8e86ebac20c4dd6e388e79ea"
+        "bytes": 49296701,
+        "sha256": "4c74704bc7bfca6ed51989cc303e712c3ef6fbcc3050917a9208dbcbb7fc8458"
       }
     ],
-    "cli": "https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-gateway-v0.1.0"
+    "cli": "https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-gateway-v0.1.2/sqtp-gateway-0.1.2-cli.zip"
   },
   {
     "id": "agent",
     "title": "sQTP Agent",
-    "version": "0.1.1",
-    "requires": "sqget 0.2.1+",
-    "tag": "sqtp-agent-v0.1.1",
+    "version": "0.1.2",
+    "requires": "sqget 0.2.2",
+    "tag": "sqtp-agent-v0.1.2",
     "files": [
       {
-        "name": "sqtp-agent-0.1.1-macos-arm64.zip",
+        "name": "sqtp-agent-0.1.2-macos-arm64.zip",
         "platform": "macos-arm64",
-        "bytes": 39326007,
-        "sha256": "bf9b8b58aba63e19b2430da46f56c8dce52b522ca4f76d57b6253afb4e06053b"
+        "bytes": 39337134,
+        "sha256": "35ed9f6f86c47f15e5d7523fd059326d426fb68309b7b331dfa1807027675ee0"
       },
       {
-        "name": "sqtp-agent-0.1.1-macos-x64.zip",
+        "name": "sqtp-agent-0.1.2-macos-x64.zip",
         "platform": "macos-x64",
-        "bytes": 41341420,
-        "sha256": "0d4299d4cff697ca3e4230920378429a1ac5d2796ee1a933a6b9601c91eb7d13"
+        "bytes": 41349457,
+        "sha256": "b9e95fe99f022ca4a46269ba928579ad068a1a6ed5b80c879410367b254e722c"
       },
       {
-        "name": "sqtp-agent-0.1.1-windows-x64.zip",
+        "name": "sqtp-agent-0.1.2-windows-x64.zip",
         "platform": "windows-x64",
-        "bytes": 35756755,
-        "sha256": "1929aa8e94809e63412d133544a4ac63888a1e587a9775d94a4f843c75631448"
+        "bytes": 35765079,
+        "sha256": "1c4656668459fd5c0d17438636ded5a54c2bd00114027cc2d9767d383ea893bf"
       },
       {
-        "name": "sqtp-agent-0.1.1-linux-x64.zip",
+        "name": "sqtp-agent-0.1.2-linux-x64.zip",
         "platform": "linux-x64",
-        "bytes": 49380858,
-        "sha256": "737486b5c6fe31ec59b967a0737a9045574fc9a74c36c843bb7c3273f8976bb9"
+        "bytes": 49388517,
+        "sha256": "3031d9985079770e41419fae211520b752ca26f7c0aeda34553eb8f752ec0ec2"
       },
       {
-        "name": "sqtp-agent-0.1.1-linux-arm64.zip",
+        "name": "sqtp-agent-0.1.2-linux-arm64.zip",
         "platform": "linux-arm64",
-        "bytes": 49245752,
-        "sha256": "31a031da77c3e7e128ce94c05e5ddd365ae6b4d5f3de287e464b0cd7ed562acd"
+        "bytes": 49249090,
+        "sha256": "8dcbd27b544ab833693fb19c56aadae3d474c289a57471db0552ac8764e16fb3"
       }
     ],
-    "cli": "https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-agent-v0.1.0"
+    "cli": "https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-agent-v0.1.2/sqtp-agent-0.1.2-cli.zip"
   }
 ]
