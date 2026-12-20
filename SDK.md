@@ -1,8 +1,10 @@
-# sQTP SDK 0.1.0 / 开发者预览版
+# sQTP SDK 0.1.1 / 开发者预览版
 
-[Download the SDK · 下载 SDK](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-sdk-v0.1.0)
+[Download the SDK · 下载 SDK](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-sdk-v0.1.1)
 
-选择与应用架构匹配的 ZIP。每份 ZIP 都有同名签名索引。请使用独立可信的发布者证书验证，最低版本为 `2026122001`。本预览版用于受控环境的集成测试。
+新增 Node.js 下载码查询。运行 `node examples/describe.mjs /absolute/path/to/sqtp APP-STABLE` 可在下载前核验发布者、文件名、版本、大小和传输方式。请预先配置可信发布者，并替换示例码。查询可能访问解析服务并记录防回滚版本，不会下载文件内容。原生库与 0.1.0 一致。
+
+选择与应用架构匹配的 ZIP。每份 ZIP 都有同名签名索引。请使用独立可信的发布者证书验证，最低版本为 `2026122002`。本预览版用于受控环境的集成测试。
 
 | 应用平台 | 架构 | 接入方式 |
 |---|---|---|
@@ -33,7 +35,8 @@ outside this preview's test coverage. Web, React and React Native provide
 links only. Flutter callers must integrate the native library with their
 platform build.
 
-# sQTP SDK · 0.1.0 preview
+
+# sQTP SDK · 0.1.1 developer preview
 
 For trusted applications. Use only locally configured paths, authorities,
 versions and limits. Never pass an incoming JSON object directly to a binding.
@@ -42,6 +45,28 @@ Keep private keys outside served directories. A full download of signed data
 requires per-task approval. There is no automatic protocol fallback.
 
 ## Node.js 22+
+
+### Inspect a download code before requesting a file
+
+New in 0.1.1, `await sdk.describe(code, { signal })` verifies the signed
+metadata using the locally configured publisher and trust profile. It may
+contact a resolver and update local rollback records. It does not download
+the file or grant permission for a full transfer.
+
+    node examples/describe.mjs /absolute/path/to/sqtp APP-STABLE
+
+Replace APP-STABLE with a trusted code. The result includes name, size in
+bytes, version, root, publisher, expires, engine and the native, tcp, quic
+and http availability flags. Treat the name as a display hint. Choose a
+safe local output path separately. Use a fresh lookup when the code changes.
+An alias may point to a newer version by the time receive runs.
+
+Invalid codes, unknown publishers and unsupported numeric ranges reject
+the promise. A cancelled lookup also rejects. Keep credentials, codes
+and resolver details out of logs. This addition is specific to Node.js.
+Native libraries and the browser handoff API are unchanged.
+
+### Running transfers
 
 The Node adapter needs the sQTP CLI 0.2.0 on the same host. Use an absolute
 path and import createSqtp from index.mjs. It spawns one process per operation
