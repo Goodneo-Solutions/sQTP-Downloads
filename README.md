@@ -1,7 +1,7 @@
 # sQTP Downloads
 
 Official downloads for the Superroute sQTP project. This repository distributes
-command-line tools and verification files. It contains no SDK or protocol source.
+command-line tools, SDK packages and verification files. The protocol core source remains private.
 
 [Browse all releases](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases) · [sQTP on Superroute](https://superroute.ca/sqtp) · [Download Center](https://admin.superroute.ca/download#sqtp)
 
@@ -13,12 +13,16 @@ command-line tools and verification files. It contains no SDK or protocol source
 | Command-line downloader and repair | [sqtp download and sqtp repair](GUIDE.md#command-line-downloader-and-repair) | Included in sQTP CLI |
 | Multi-device server | [sqtp serve](GUIDE.md#multi-device-receiver) | Included in sQTP CLI |
 | sQTP Indexer | [0.1.0](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-indexer-v0.1.0) | Developer preview |
-| SuperDownload desktop and CLI | In development | No public build yet |
+| sQTP SDK | [0.1.0](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-sdk-v0.1.0) · [Integration guide](SDK.md) · [Manifest](sdk-manifest.json) | Developer preview |
+| SuperDownload for Linux, macOS, Windows and Android | In development | No public build yet |
 | Caddy and Nginx plugins | Planned | No public build yet |
 
 [CLI guide](GUIDE.md) · [Indexer guide](INDEXER.md) · [Machine-readable catalog](catalog.json)
 
-## Choose a build
+SuperDownload includes sqget on desktop. Android uses the embedded SDK.
+iOS and Web are SDK integration targets only. Web helpers hand off links.
+
+## Choose a desktop build
 
 | System | Processor | File suffix |
 |---|---|---|
@@ -64,3 +68,5 @@ download as a new trust anchor.
 这里是 sQTP 的统一官方下载仓库。请在 [版本列表](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases)
 中选择系统和处理器对应的 ZIP 文件，下载后按上表核对校验值。标记为
 Pre-release 的版本仅供受控环境测试。GitHub 自动生成的源码压缩包不含可执行程序。
+
+[sQTP SDK 接入说明](SDK.md)包含移动端和桌面端的支持范围。SuperDownload 仅面向 Linux、macOS、Windows 和 Android。iOS 和 Web 仅提供 SDK 接入。
