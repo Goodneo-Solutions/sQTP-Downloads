@@ -1,0 +1,92 @@
+[
+  {
+    "id": "caddy",
+    "title": "sQTP for Caddy",
+    "version": "0.1.0",
+    "requires": "Caddy 2.11.9",
+    "tag": "caddy-sqtp-v0.1.0",
+    "files": [
+      {
+        "name": "caddy-sqtp-0.1.0-linux-x64.zip",
+        "platform": "linux-x64",
+        "bytes": 19600606,
+        "sha256": "be093994233fbe50de5aad29239b41f6eece2cc77562de13b3c440890c71661e"
+      },
+      {
+        "name": "caddy-sqtp-0.1.0-linux-arm64.zip",
+        "platform": "linux-arm64",
+        "bytes": 17663751,
+        "sha256": "61d191ff4c40ca96a444549dd3d0bc2ad02781e40b75a7080694483657c5dd1c"
+      },
+      {
+        "name": "caddy-sqtp-0.1.0-macos-arm64.zip",
+        "platform": "macos-arm64",
+        "bytes": 18232648,
+        "sha256": "eb04e6eb63cfcb258361d6ad11c70bb5b5e0dc29b3f07969e79f3bc064a32688"
+      },
+      {
+        "name": "caddy-sqtp-0.1.0-macos-x64.zip",
+        "platform": "macos-x64",
+        "bytes": 20511436,
+        "sha256": "598b80839221f1e897224e40a8fa01b6602d415e8463f6f708366fc0cdcd09f5"
+      },
+      {
+        "name": "caddy-sqtp-0.1.0-windows-x64.zip",
+        "platform": "windows-x64",
+        "bytes": 19928654,
+        "sha256": "602b8a65f83ba5dc362e6b4317264c813f5a0317714796ed0a7e883ff8bc0ddf"
+      }
+    ]
+  },
+  {
+    "id": "nginx",
+    "title": "sQTP for Nginx",
+    "version": "0.1.0",
+    "requires": "Debian 13 · nginx 1.26.3",
+    "tag": "nginx-sqtp-v0.1.0",
+    "files": [
+      {
+        "name": "nginx-sqtp-0.1.0-linux-x64.zip",
+        "platform": "linux-x64",
+        "bytes": 32553,
+        "sha256": "876fea2c7e377eb7b4877acd4ed7d0726d008d0af4d8e1f21c9d6f760f027213"
+      },
+      {
+        "name": "nginx-sqtp-0.1.0-linux-arm64.zip",
+        "platform": "linux-arm64",
+        "bytes": 33219,
+        "sha256": "2cfab71d19444f33d64af8159afa94b27c961fcc99852eb74599efa95d39d604"
+      }
+    ]
+  },
+  {
+    "id": "gateway",
+    "title": "sQTP Gateway",
+    "version": "0.1.0",
+    "requires": "Node.js ≥ 22.15 · sqi 0.1.0 + sqtp (sqget 0.2.1)",
+    "tag": "sqtp-gateway-v0.1.0",
+    "files": [
+      {
+        "name": "sqtp-gateway-0.1.0-node22.zip",
+        "platform": "node22",
+        "bytes": 6653,
+        "sha256": "17c2cfaf4e90ebd81a539ffd617b3615d5dba1321e470ff7aca97c38318f7504"
+      }
+    ]
+  },
+  {
+    "id": "agent",
+    "title": "sQTP Agent",
+    "version": "0.1.0",
+    "requires": "Node.js ≥ 22.15 · sqget 0.2.1",
+    "tag": "sqtp-agent-v0.1.0",
+    "files": [
+      {
+        "name": "sqtp-agent-0.1.0-node22.zip",
+        "platform": "node22",
+        "bytes": 5531,
+        "sha256": "74f8a0b493e13f65b4a5686431455e621496deddf524b07caf1723687c4c6f0d"
+      }
+    ]
+  }
+]
