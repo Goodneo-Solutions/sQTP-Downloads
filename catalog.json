@@ -120,10 +120,355 @@
         "TEST-RESULTS.md": "94a86d93a54fd58e9e77b6623f16e1a07eff94ea661f631840baacd1caeb5812",
         "publisher.der": "8f6c3a730506dc9c19f261c45c515e8ec13781419746d2242f44f1f3d1a767a8"
       }
+    },
+    {
+      "id": "superdownload",
+      "version": "0.1.7",
+      "sequence": 2026122003,
+      "tag": "superdownload-v0.1.7",
+      "channel": "preview",
+      "files": [
+        {
+          "platform": "linux-arm64",
+          "format": "AppImage",
+          "kind": "desktop",
+          "name": "SuperDownload-0.1.7-aarch64.AppImage",
+          "bytes": 172726792,
+          "sha256": "3fabc8c962962cd716e4a573f5c0237af091986d7730257c7974e979f4b341dd",
+          "index_sha256": "c4d9ef53aa6755b7a9d8232e7b5bdc055e55c2bb39f9fa75aaef7c191c2926f6",
+          "root": "00f0ff5f021e277a3cad9ba56cea678de3a4facccbb5e17d8bcdfaf7d1894232",
+          "content_code": "ADYP6XYCDYTXUPFNTOSWZ2THRXR2J6WMZO26C7MLZX5PPUMJIIZA"
+        },
+        {
+          "platform": "android-arm64",
+          "format": "apk",
+          "kind": "mobile",
+          "name": "SuperDownload-0.1.7-android-arm64.apk",
+          "bytes": 18765097,
+          "sha256": "88d055d9b984bc57784b75cf1ad087c6d8970fb04df3dbfd65f9651345f834f0",
+          "index_sha256": "16bae28fa68c84ae8a49f174356dcb5096709c942b7dfac09fc8778081c60980",
+          "root": "1e982fb8b6cbd441afa20dfa88a4da0f8a904103b93712df72aaeb1a342cf193",
+          "content_code": "D2MC7OFWZPKEDL5CBX5IRJG2B6FJAQIDXE3RFX3SVLVRUNBM6GJQ"
+        },
+        {
+          "platform": "linux-arm64",
+          "format": "tar.gz",
+          "kind": "desktop",
+          "name": "SuperDownload-0.1.7-linux-arm64.tar.gz",
+          "bytes": 187347635,
+          "sha256": "d79e6a5a601df48df294cac690bfe4b555554117a360848d9e0b2dc0dc959de6",
+          "index_sha256": "d6e326c052ce7b79afb06fafdce1ef9b84182b16273702808493cd2a890dd93e",
+          "root": "e51275c17e867d07986623bb45fa42e6a3f316c72aa95e0f95beb1a88904b3ef",
+          "content_code": "4UJHLQL6QZ6QPGDGEO5UL6SC42R7GFWHFKUV4D4VX2Y2RCIEWPXQ"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "tar.gz",
+          "kind": "desktop",
+          "name": "SuperDownload-0.1.7-linux-x64.tar.gz",
+          "bytes": 187954656,
+          "sha256": "7ef0244e6474dd7861b45076642a9d4362a09b1ab8c8acde22069bb64437db63",
+          "index_sha256": "85f01133c4d9e9634e81151c3b8ceaba29186212f484caf04c946b9a3f50313c",
+          "root": "20ddb723fd3e3225a501c0ed00ea550cb6abba5a3363f10cbd383349eee293bb",
+          "content_code": "EDO3OI75HYZCLJIBYDWQB2SVBS3KXOS2GNR7CDF5HAZUT3XCSO5Q"
+        },
+        {
+          "platform": "macos-arm64",
+          "format": "zip",
+          "kind": "desktop",
+          "name": "SuperDownload-0.1.7-macos-arm64.zip",
+          "bytes": 179191296,
+          "sha256": "1223a7f38bf86bda2f3e53305240c14bee8d282434aecec12b9a4e195aa4560a",
+          "index_sha256": "cb5588ebf06c0739ed1b1548ad290940878695e34e48db80eafbb49ab41a8fbf",
+          "root": "3fd9f7fd11c34f1d5c80d44d6f2e657e3ebf564f8004b6757fe3084056b6aef1",
+          "content_code": "H7M7P7IRYNHR2XEA2RGW6LTFPY7L6VSPQACLM5L74MEEAVVWV3YQ"
+        },
+        {
+          "platform": "macos-x64",
+          "format": "zip",
+          "kind": "desktop",
+          "name": "SuperDownload-0.1.7-macos-x64.zip",
+          "bytes": 190574874,
+          "sha256": "d04f2fde4a444c09454b3edbe17ce31c9d77e10fedd3e90e846de3ea755457ce",
+          "index_sha256": "5e9a849f983dcabd20273043f0acf5ed9395c30c689be6303a46f89f8bc71ccf",
+          "root": "0ed35230846b4b1a8eb5d068e60276286edd8aaf272b6f1e72ae0efb30969faf",
+          "content_code": "B3JVEMEENNFRVDVV2BUOMATWFBXN3CVPE4VW6HTSVYHPWMEWT6XQ"
+        },
+        {
+          "platform": "windows-x64",
+          "format": "zip",
+          "kind": "desktop",
+          "name": "SuperDownload-0.1.7-windows-x64.zip",
+          "bytes": 211598084,
+          "sha256": "d0db414b4a46f0045e001c994569101ee9a87ff9a15ae301651fe6fa5b4b2b94",
+          "index_sha256": "fab26ec8887197d18a677ab341a7d5a2f121974d4dc89bb634fb44878b9ab0ee",
+          "root": "838195ca3217ff7d52d51182503f240d1b2c32bfbfb86df8eda355ccba74dbd7",
+          "content_code": "QOAZLSRSC77X2UWVCGBFAPZEBUNSYMV7X64G36HNUNK4ZOTU3PLQ"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "AppImage",
+          "kind": "desktop",
+          "name": "SuperDownload-0.1.7-x86_64.AppImage",
+          "bytes": 174299640,
+          "sha256": "7b3b8167a63acd207e7a22bc5742bdad8ce70b636067a7e723cca1aa2ee75359",
+          "index_sha256": "6b2d950801096cd28e1e742e1210d9eb7b2e45fc7eae497605b381b5e4dbb115",
+          "root": "88e0215da16becb16d95772630f1babc332c86965258042d8ee377852b19dd15",
+          "content_code": "RDQCCXNBNPWLC3MVO4TDB4N2XQZSZBUWKJMAILMO4N3YKKYZ3UKQ"
+        },
+        {
+          "platform": "linux-arm64",
+          "format": "pkg.tar.zst",
+          "kind": "cli",
+          "name": "sqget-0.1.7-1-aarch64.pkg.tar.zst",
+          "bytes": 58241890,
+          "sha256": "90028e3d65e5d985c55a73c2e8be280ba0f1a5d2dc4a99b5e3efe45c4af73cfe",
+          "index_sha256": "71ef55fbd25fccbea257a922587a11e9a70c9777ff8782a124cb00f97cb6ef9f",
+          "root": "ea86e5de7973bce9ae9f9219598a6b32ea957d0fef83b9799861475186f99133",
+          "content_code": "5KDOLXTZOO6OTLU7SIMVTCTLGLVJK7IP56B3S6MYMFDVDBXZSEZQ"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "pkg.tar.zst",
+          "kind": "cli",
+          "name": "sqget-0.1.7-1-x86_64.pkg.tar.zst",
+          "bytes": 59638861,
+          "sha256": "ee1b100227997747071ae8d04a9efab4e3d9b2d752bfd3074bff2802243d3c82",
+          "index_sha256": "cf872a61de48b22c61f05d39d7578e5aabbe1c36021fd410bd44bd6c1d06d96a",
+          "root": "94347414a90696f3bae166e9a77f5af1e84ad698f0ca104c027b8b433f39917f",
+          "content_code": "SQ2HIFFJA2LPHOXBM3U2O7226HUEVVUY6DFBATACPOFUGPZZSF7Q"
+        },
+        {
+          "platform": "linux-arm64",
+          "format": "rpm",
+          "kind": "cli",
+          "name": "sqget-0.1.7-1.aarch64.rpm",
+          "bytes": 58562668,
+          "sha256": "3f3b5ab51ef3335e437da3054a11a98350351ce2314174b05cad31be3a01620a",
+          "index_sha256": "4053ed00f32a9b02edb82272bff8c3a900bb7f529b36bd9aa53736f3a096c202",
+          "root": "9a687aaad9c454093ee97ee26860b8512a96a7909c3fb07d0afbfd8762888740",
+          "content_code": "TJUHVKWZYRKASPXJP3RGQYFYKEVJNJ4QTQ73A7IK7P6YOYUIQ5AA"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "rpm",
+          "kind": "cli",
+          "name": "sqget-0.1.7-1.x86_64.rpm",
+          "bytes": 60019099,
+          "sha256": "5fb3084a51e4cd5d465bcbf93b066587f7cb8e17d6b25f8497bd88c2cbe52bd1",
+          "index_sha256": "01765f7ad37199ef834d2187a97e5718de8391fff911e46c68e8169fe99750dd",
+          "root": "3c15c438e813c3367b7387ca1ece9be52514e0f2640bd6b32b9c601c06450a2d",
+          "content_code": "HQK4IOHICPBTM63TQ7FB5TU34USRJYHSMQF5NMZLTRQBYBSFBIWQ"
+        },
+        {
+          "platform": "linux-arm64",
+          "format": "AppImage",
+          "kind": "cli",
+          "name": "sqget-0.1.7-aarch64.AppImage",
+          "bytes": 57084424,
+          "sha256": "2330e50ea601e60b99cdced66dd60318967e3127d5b131245b98d77325884a39",
+          "index_sha256": "d25b3aa8e04d821b5a56385e3d0afd79a94802707484b9c03a04b25243eae5c4",
+          "root": "2c15f7d806bd151f7643b7f7c662f2803db79fdd250639022a85eb4ef84646c9",
+          "content_code": "FQK7PWAGXUKR65SDW734MYXSQA63PH65EUDDSARKQXVU56CGI3EQ"
+        },
+        {
+          "platform": "android-arm64",
+          "format": "tar.gz",
+          "kind": "cli",
+          "name": "sqget-0.1.7-android-arm64.tar.gz",
+          "bytes": 6120667,
+          "sha256": "a3d60979b218e6e3ec1444b76cfeeab502f2d68024aaebf67faaf9728d295f9a",
+          "index_sha256": "5df92307dd839b47f59b2504f4ce838b2d3081dfb912e49480bedad9d782cc3e",
+          "root": "c6fff2c50cd1eb02d7c86a1581b41b51c29222696d312caf7455e779fb456c2e",
+          "content_code": "Y377FRIM2HVQFV6INIKYDNA3KHBJEITJNUYSZL3UKXTXT62FNQXA"
+        },
+        {
+          "platform": "linux-arm64",
+          "format": "tar.gz",
+          "kind": "cli",
+          "name": "sqget-0.1.7-linux-arm64.tar.gz",
+          "bytes": 62041275,
+          "sha256": "77055da15e37756838adcb32fb5a7bd780a4ea8ee2b72738847f279454d2f799",
+          "index_sha256": "25256099ff32f07803a9d0d72c7d2a0ca371491a432122b3b6786643e22effc4",
+          "root": "08b2de396c78159bcd5fd7374e2c3fdbce41adb49fc0e058ad2d21e14157f359",
+          "content_code": "BCZN4OLMPAKZXTK7243U4LB73PHEDLNUT7AOAWFNFUQ6CQKX6NMQ"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "tar.gz",
+          "kind": "cli",
+          "name": "sqget-0.1.7-linux-x64.tar.gz",
+          "bytes": 63616810,
+          "sha256": "9add46bee54165e71f1eaf5b03a3de1fb6799fcd45716b97e0a3d0494ed2c54e",
+          "index_sha256": "0665e1a16f26c105492697dcb2f0c4b9cf66569fbbe6bb6ed05fef7c610b612c",
+          "root": "51e87f2ef188059aaab6d823818e1260b46da9f0cc8f58ead1d45b92040a25ee",
+          "content_code": "KHUH6LXRRACZVKVW3ARYDDQSMC2G3KPQZSHVR2WR2RNZEBAKEXXA"
+        },
+        {
+          "platform": "macos-arm64",
+          "format": "dmg",
+          "kind": "cli",
+          "name": "sqget-0.1.7-macos-arm64.dmg",
+          "bytes": 64646155,
+          "sha256": "3a91fe1740414df63aae6a60e996057a82e0d430803017865579fe7d7e85ba6d",
+          "index_sha256": "9c175d0cfb68c3f95124365aca963c8ac065ffdbf3ab8c5ecceb12202b41d1aa",
+          "root": "70ec222448edc4bf5dad9ea8db2caa90f8add7c172f784f29d25f7aac53a1dae",
+          "content_code": "ODWCEJCI5XCL6XNNT2UNWLFKSD4K3V6BOL3YJ4U5EX32VRJ2DWXA"
+        },
+        {
+          "platform": "macos-arm64",
+          "format": "zip",
+          "kind": "cli",
+          "name": "sqget-0.1.7-macos-arm64.zip",
+          "bytes": 57720477,
+          "sha256": "22511d10f36b518bd6cc6573b006dc21c750abd452adedbe893a3298b7d7118e",
+          "index_sha256": "7e57881faa16ab2b581f2b280a6670479947a6ae7307a9ca8c359adf927a756a",
+          "root": "68323e4e2645778f9e90cf26d0ae676f3da58ff489ed60451ed2271900f85dc6",
+          "content_code": "NAZD4TRGIV3Y7HUQZ4TNBLTHN462LD7URHWWARI62ITRSAHYLXDA"
+        },
+        {
+          "platform": "macos-x64",
+          "format": "dmg",
+          "kind": "cli",
+          "name": "sqget-0.1.7-macos-x64.dmg",
+          "bytes": 69288705,
+          "sha256": "1b6053b4e553b6d4dbe86f52f7bf8b61e11305952b8b24016780ceaf6910f460",
+          "index_sha256": "62d9ff19bbd6a7e69f4c8e85626eb88aa3dc551ab62168d476f59d199b6889aa",
+          "root": "28853761683cf0eabf9a3c8bc6e7ff36791dcaa083a6e8c9d9d39ad9035adf0e",
+          "content_code": "FCCTOYLIHTYOVP42HSF4NZ77GZ4R3SVAQOTORSOZ2ONNSA2234HA"
+        },
+        {
+          "platform": "macos-x64",
+          "format": "zip",
+          "kind": "cli",
+          "name": "sqget-0.1.7-macos-x64.zip",
+          "bytes": 61649919,
+          "sha256": "e704a0cde4be97f825a5fe048501d80912464c625f3c4935427c821936e8fb09",
+          "index_sha256": "4e33ca458b2658d6ab2b116df57cb5e502e029992b5183f7b11aaffcbe7e6fc5",
+          "root": "80e867cbd94cb0f161348feb8824b3bf1036821f4e8a01115e1cb2b0df6f98a7",
+          "content_code": "QDUGPS6ZJSYPCYJUR7VYQJFTX4IDNAQ7J2FACEK6DSZLBX3PTCTQ"
+        },
+        {
+          "platform": "windows-x64",
+          "format": "zip",
+          "kind": "cli",
+          "name": "sqget-0.1.7-windows-x64.zip",
+          "bytes": 52978012,
+          "sha256": "e8c25b2ce98ab8a91d1c689cb29d1f4d87f7920c4f09eaa474a69aa676974450",
+          "index_sha256": "9f594d0670e0973d2097ac1b05ab004d8a53a4f592198dbe2df60b880dac2a5e",
+          "root": "868142a6e605d4c6cea475535b6590deebaeace9d5508a21d9a7591687946535",
+          "content_code": "Q2AUFJXGAXKMNTVEOVJVWZMQ33V25LHJ2VIIUIOZU5MRNB4UMU2Q"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "AppImage",
+          "kind": "cli",
+          "name": "sqget-0.1.7-x86_64.AppImage",
+          "bytes": 58878456,
+          "sha256": "76285e435e7bcbb35c572a8a067404e1afea089e49e2166e3bc1531cd08eca07",
+          "index_sha256": "9293fc8bd8c608ebf50987f1f8af71c4270a7617e12eb48189aab515e75d1048",
+          "root": "bf66aea49d56d90327f663f1827098435a013e7be39355b80f81176450d0a135",
+          "content_code": "X5TK5JE5K3MQGJ7WMPYYE4EYINNACPT34OJVLOAPQELWIUGQUE2Q"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "deb",
+          "kind": "cli",
+          "name": "sqget_0.1.7-1_amd64.deb",
+          "bytes": 64128230,
+          "sha256": "633c3bdd5b441b13073e830aa39eb1000388255d22a0aaa72e424101fe0c6ec3",
+          "index_sha256": "94bc43da2bab05b8da947d2b9309262cc7b2a5991c1e177a8dd495fc8233fb02",
+          "root": "e61f8bb81419b3393251864837736c3fda8dabe765ded7ae1b0da0127be3a6db",
+          "content_code": "4YPYXOAUDGZTSMSRQZEDO43MH7NI3K7HMXPNPLQ3BWQBE67DU3NQ"
+        },
+        {
+          "platform": "linux-arm64",
+          "format": "deb",
+          "kind": "cli",
+          "name": "sqget_0.1.7-1_arm64.deb",
+          "bytes": 62471616,
+          "sha256": "6de45754bb5463e59a809b7c6c82e61ec960c49464aa471ca4d433138ef34e7d",
+          "index_sha256": "34fa07ab7a5ae41f7ff2f368138a86f68aa80ed8c4ee0cfcda37244f34cc8ea3",
+          "root": "34a5994aad76b5d4462790fb646ac64d032f8b3757a517af950608b536febfd8",
+          "content_code": "GSSZSSVNO225IRRHSD5WI2WGJUBS7CZXK6SRPL4VAYELKNX6X7MA"
+        },
+        {
+          "platform": "linux-arm64",
+          "format": "pkg.tar.zst",
+          "kind": "desktop",
+          "name": "superdownload-0.1.7-1-aarch64.pkg.tar.zst",
+          "bytes": 178915255,
+          "sha256": "def49c87bcad20b833a88533a9282febe347a10b4886b1ff29f5e4b518395b5f",
+          "index_sha256": "5e1d503433ee95f50845181e31970b2869a1af7500d6a38bb2cd47f9b3716e56",
+          "root": "7270c9d4a0051b03eabe718bb4488b0a528d4f954070535ddec3a9f9fa0e8d01",
+          "content_code": "OJYMTVFAAUNQH2V6OGF3ISELBJJI2T4VIBYFGXO6YOU7T6QORUAQ"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "pkg.tar.zst",
+          "kind": "desktop",
+          "name": "superdownload-0.1.7-1-x86_64.pkg.tar.zst",
+          "bytes": 179479174,
+          "sha256": "8ec44d2048bd7ec5aa437bbeab29556f36f3d0d09519c811d12db3b708e8188f",
+          "index_sha256": "c18d55ac18d026136e5e0c3db0ab536444168660378f7e49cfc132ca0f088d4c",
+          "root": "8ab01967e119b1713c416525bc2ca3bf5548c9cfa61f2ce337f34f37214eec90",
+          "content_code": "RKYBSZ7BDGYXCPCBMUS3YLFDX5KURSOPUYPSZYZX6NHTOIKO5SIA"
+        },
+        {
+          "platform": "linux-arm64",
+          "format": "rpm",
+          "kind": "desktop",
+          "name": "superdownload-0.1.7-1.aarch64.rpm",
+          "bytes": 179699504,
+          "sha256": "8c751f7111baa3ce4a940bf49699c8582017a97f11dd9cf930032b0f5db34742",
+          "index_sha256": "e214044749b490da0ceb867baf780cfe4512f54a732dc44c166e80011edb6cf4",
+          "root": "e5de15a67a78e184a8e2aaf7f55e8d775ee46e133af80ecc2cb515ca8a131a7f",
+          "content_code": "4XPBLJT2PDQYJKHCVL37KXUNO5POI3QTHL4A5TBMWUK4VCQTDJ7Q"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "rpm",
+          "kind": "desktop",
+          "name": "superdownload-0.1.7-1.x86_64.rpm",
+          "bytes": 180222959,
+          "sha256": "98b2d8ed3c4ca79c5b750bfa48e104fa347757ca34712ba7a6e713b2e7aef03a",
+          "index_sha256": "9692661570c19b219dc1eed652af574ac246c3cf9406c3e7e8d5fc43e6b932d9",
+          "root": "39b508c4c92acdb49f13323b807b002645e842c42ea36c63af0cacf4d1ce03d0",
+          "content_code": "HG2QRRGJFLG3JHYTGI5YA6YAEZC6QQWEF2RWYY5PBSWPJUOOAPIA"
+        },
+        {
+          "platform": "linux-x64",
+          "format": "deb",
+          "kind": "desktop",
+          "name": "superdownload_0.1.7-1_amd64.deb",
+          "bytes": 189426864,
+          "sha256": "edbf6ab10c3c7634c462c9b9bc12704de6959e259fadce25d2dff0ca6b9ac945",
+          "index_sha256": "376a7968d22a7c329fa133fb3207ea7c75494cd964ef0d691c7ebc757f5a0095",
+          "root": "a88d09c9291fb87bfde3d787b5abf4a62f09dc30fa192e4cfb7a9c0753570f30",
+          "content_code": "VCGQTSJJD64HX7PD26D3LK7UUYXQTXBQ7IMS4TH3PKOAOU2XB4YA"
+        },
+        {
+          "platform": "linux-arm64",
+          "format": "deb",
+          "kind": "desktop",
+          "name": "superdownload_0.1.7-1_arm64.deb",
+          "bytes": 188537052,
+          "sha256": "ca4f3e0b70078a6ad19302f0d215bb071fcb9158a7ec084761ea074d58a0a1cc",
+          "index_sha256": "597c1243d88e4cb290f0fd85c20912beb52d96ad19b5b9588950714b99d56b9e",
+          "root": "9bc9d661d3dcc270b3afb05cd42ab6712e22843846a0955a37586dcabc354dd6",
+          "content_code": "TPE5MYOT3TBHBM5PWBONIKVWOEXCFBBYI2QJKWRXLBW4VPBVJXLA"
+        }
+      ],
+      "checksums": {
+        "manifest.json": "1c7b1f49882c52786b17ce39c9b1b627d77175946f7a8eb70aa45d38e751a3e3",
+        "manifest.json.sqi": "f638d4998e612c95b2b42ea83f5aaa0479b80984829f374792e21ae4f42d6204",
+        "publisher.der": "8f6c3a730506dc9c19f261c45c515e8ec13781419746d2242f44f1f3d1a767a8",
+        "SUPERDOWNLOAD.md": "667a9e8dc9408feaca8001c495a22ca6ffa451277ce0874c5a3ba06f7e370403",
+        "TEST-RESULTS.md": "5f460e66b314bcd6c4a154450a9ff7a43394332d2c407b5ee81ea37140e37381"
+      }
     }
   ],
   "planned": [
-    "SuperDownload",
     "caddy-sqtp",
     "nginx-sqtp"
   ]
