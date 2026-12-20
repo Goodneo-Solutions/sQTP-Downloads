@@ -1,4 +1,4 @@
-# SuperDownload 0.2.1 · Desktop and CLI · Developer preview
+# SuperDownload 0.2.2 · Desktop and CLI · Developer preview
 
 [Choose a platform](https://superroute.ca/sqtp?lang=en#superdownload) · See TEST-RESULTS.md in the same release.
 
@@ -6,7 +6,7 @@ The desktop restores eligible unfinished jobs on hold. Use Retry for interrupted
 
 The desktop CLI supports sqget check-release VERSION and sqget self-update VERSION --reuse ORIGINAL_ARCHIVE -o NEW_ARCHIVE for newer matching packages. The signed manifest is fetched separately. A full package transfer requires explicit permission. The verified index cache has a soft 512 MiB limit. Use sqget cache list --json and sqget cache trim BYTES --yes to inspect and trim it.
 
-Use your browser to download the 0.2.1 packages from GitHub. The desktop and Rust CLI also recognize official SuperDownload package and .sqi links for new releases. They verify the signed manifest before downloading package data. Android system downloads do not use this feature. The desktop includes an experimental Chromium extension.
+Use your browser to download the 0.2.2 packages from GitHub. The desktop and Rust CLI also recognize official SuperDownload package and .sqi links for new releases. They verify the signed manifest before downloading package data. Android system downloads do not use this feature. The desktop includes an experimental Chromium extension.
 
  Use the new package and its matching signed index together. The desktop uses the operating system WebView and includes the Rust command-line client. Both clients use the pinned sQTP 0.2.0 executable and sqfetch. No Node.js installation is needed.
 
@@ -36,7 +36,7 @@ An estimate reads signed metadata and scans local data. For official packages, a
 
 [桌面版及移动端下载](https://superroute.ca/sqtp?lang=zh#superdownload) · [开放应用中心](https://open.superroute.ca/developer/sqtp?lang=chs#superdownload)
 
-0.2.1 使用系统网页组件和 Rust 版 sqget。Windows 需要 WebView2，macOS 使用 WKWebView，Linux 需要 WebKitGTK 4.1。桌面版内置 sqget。服务器和只用终端的用户可展开独立命令行下载区。每台设备选择一种格式即可。下载后先核对 SHA-256，解压后保留同目录文件。Windows 选择 x64，macOS 按芯片选择版本。Linux 需要 glibc 2.38 或更高版本，命令行工具无需图形环境。Android 应用与命令行工具分开发布，均面向 ARM64。Android 命令行版支持直连及签名 HTTPS 下载与修复，具体参数见包内说明。
+0.2.2 使用系统网页组件和 Rust 版 sqget。Windows 需要 WebView2，macOS 使用 WKWebView，Linux 需要 WebKitGTK 4.1。桌面版内置 sqget。服务器和只用终端的用户可展开独立命令行下载区。每台设备选择一种格式即可。下载后先核对 SHA-256，解压后保留同目录文件。Windows 选择 x64，macOS 按芯片选择版本。Linux 需要 glibc 2.38 或更高版本，命令行工具无需图形环境。Android 应用与命令行工具分开发布，均面向 ARM64。Android 命令行版支持直连及签名 HTTPS 下载与修复，具体参数见包内说明。
 
 桌面端重启后会暂停恢复的队列，已中断的任务需手动重试。带凭据、临时授权等任务不会保存。保留原始安装包可供后续更新复用。签名更新包下载后需手动安装，全量传输默认关闭。首次安装请用浏览器下载。桌面版与 Rust 版 sqget 可识别后续版本的官方安装包链接和 .sqi 链接，先验证签名清单。Android 系统下载不含这项功能。浏览器扩展仍在测试。
 
@@ -49,3 +49,14 @@ An estimate reads signed metadata and scans local data. For official packages, a
 可通过 --reuse-dir 指定最多八个目录，通过 --donor 指定其他旧文件。只搜索目录当前层，复用数据需校验。使用 --route 列出同一发布者的备选直连地址。首次使用主地址，之后可参考最近一小时的有效测速，每次只建立一条直连。常规签名 HTTP 可通过 --mirror 增加同协议镜像，文件和验证标识应保持一致。按成本选择全量需要同时启用 --prefer-fastest 和 --allow-full-download。
 
 注册 sqtp:// 后，在 Chromium 中加载桌面包内的 resources/extension 目录（macOS 为 Contents/Resources/extension）。在其他 HTTPS 页面点击扩展按钮，可识别同源 .sqi 或匹配的 data-sqtp-index 链接。打开后仍需确认，按住 Shift 点击可继续使用浏览器下载。
+## Tray / 系统托盘
+
+Close the desktop window to continue transfers when the tray is available. Choose Show to restore the window or Quit to exit. Exiting with pending work requires confirmation. On Linux use a desktop with an AppIndicator host. Without an available tray, closing follows the normal exit flow. The CLI and Android app do not use a desktop tray.
+
+桌面版有托盘时，关闭窗口后继续下载。使用菜单栏或托盘菜单打开窗口、退出程序。有未完成任务时退出需确认。Linux 需要支持 AppIndicator 的桌面。独立命令行版与 Android 不使用桌面托盘。
+
+## Parallel transfer
+
+Use sqget split FILE 2 -o PARTS on the publisher. Serve each part from a separate authenticated endpoint. Use sqget stripe native PARTS/plan.json ADDRESS1 ADDRESS2 --identity RX --peer TX_CERT --root TRUSTED_ROOT --max BYTES -o OUTPUT on the desktop CLI. The same workflow supports tcp and quic. Pin the publisher and the root independently. Full HTTP fallback requires explicit permission.
+
+发布端先用 sqget split 分片，在不同端点提供分片。接收端用 sqget stripe 并行下载，支持 Native、TCP 和 QUIC。请独立核对发布者身份及根摘要。全量 HTTP 回退需要明确授权。
