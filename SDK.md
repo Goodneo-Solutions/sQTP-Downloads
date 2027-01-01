@@ -1,10 +1,12 @@
-# sQTP SDK 0.1.1 / 开发者预览版
+# sQTP SDK 0.1.5 / 开发者预览版
 
-[Download the SDK · 下载 SDK](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-sdk-v0.1.1)
+[Download the SDK · 下载 SDK](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-sdk-v0.1.5)
 
-新增 Node.js 下载码查询。运行 `node examples/describe.mjs /absolute/path/to/sqtp APP-STABLE` 可在下载前核验发布者、文件名、版本、大小和传输方式。请预先配置可信发布者，并替换示例码。查询可能访问解析服务并记录防回滚版本，不会下载文件内容。原生库与 0.1.0 一致。
+内置库和 Node.js 接口已升级到 sQTP 0.2.1。两端都是这个版本时，Native 单次传输不再在约 10 GB 处中断。发送端在 `sync-send` 的参数里加 `--content`、接收端（sQTP CLI 0.2.1）也加同一选项，就能按内容复用位置变动过的数据。新增 Node.js 和 Rust 的下载与更新接口，用法见下文。
 
-选择与应用架构匹配的 ZIP。每份 ZIP 都有同名签名索引。请使用独立可信的发布者证书验证，最低版本为 `2026122002`。本预览版用于受控环境的集成测试。
+Node.js 可以先查询下载码。运行 `node examples/describe.mjs /absolute/path/to/sqtp APP-STABLE` 可在下载前核验发布者、文件名、版本、大小和传输方式。请预先配置可信发布者，并替换示例码。查询可能访问解析服务并记录防回滚版本，不会下载文件内容。接口与 0.1.1 兼容。
+
+选择与应用架构匹配的 ZIP。每份 ZIP 都有同名签名索引。请使用独立可信的发布者证书验证，最低版本为 `2027010106`。本预览版用于受控环境的集成测试。
 
 | 应用平台 | 架构 | 接入方式 |
 |---|---|---|
@@ -13,7 +15,7 @@
 | macOS | Apple Silicon、Intel | 动态库、Swift、C、Python、Dart、.NET |
 | Linux | x64、ARM64 | 动态库、C、Python、Dart、.NET |
 | Windows | x64 | DLL、C、Python、Dart、.NET |
-| Node.js 22+ | 与 sQTP CLI 匹配 | 加载 index.mjs，需要另装 sQTP CLI 0.2.0 |
+| Node.js 22+ | 与 sQTP CLI 匹配 | 加载 index.mjs，需要另装 sQTP CLI 0.2.1 |
 | Web、React、React Native | 链接交接 | HTTPS 下载地址和 sqtp:// 唤起，需安装对应应用 |
 
 原生库提供阻塞式文件接口。请在工作线程执行。用 `init` 创建独立设备身份，私钥只保存在本机。双方通过可信渠道交换公钥证书。服务端用 `publish` 发布指定文件，客户端用 `pull` 拉取。客户端需要从可信渠道获得目标文件的根摘要。多客户端上传使用 Node.js 的 `serve` 和客户端的 `send`。不要把网络请求直接作为 SDK 参数执行。
@@ -24,9 +26,8 @@
 
 The SDK release contains eight ZIPs. The manifest is sdk-manifest.json.
 Use the trusted publisher certificate with the signed manifest and matching
-sidecars. The embedded libraries are built from the 0.2.1 core candidate.
-The Node adapter uses the separately published 0.2.0 CLI.
-The two are independently versioned. Apple notarization and Authenticode
+sidecars. The embedded libraries and the Node adapter are on sQTP 0.2.1.
+The adapter uses the separately published CLI. Apple notarization and Authenticode
 publisher signing are not included.
 
 Direct pull was tested on macOS, Linux and Windows. Android and iOS tests
@@ -36,7 +37,7 @@ links only. Flutter callers must integrate the native library with their
 platform build.
 
 
-# sQTP SDK · 0.1.1 developer preview
+# sQTP SDK · 0.1.5 developer preview
 
 For trusted applications. Use only locally configured paths, authorities,
 versions and limits. Never pass an incoming JSON object directly to a binding.
@@ -68,7 +69,7 @@ Native libraries and the browser handoff API are unchanged.
 
 ### Running transfers
 
-The Node adapter needs the sQTP CLI 0.2.0 on the same host. Use an absolute
+The Node adapter needs the sQTP CLI 0.2.1 on the same host. Use an absolute
 path and import createSqtp from index.mjs. It spawns one process per operation
 and accepts an AbortSignal. No shell, SDK daemon or sqget install is required.
 See examples/publish.mjs and examples/pull.mjs. For a long-running receiver
@@ -111,3 +112,43 @@ existing file. Use a dedicated writable directory for sQTP state.
 Preview limitations include no embedded job cancellation, no browser UDP, and
 no compatibility guarantee for the JSON API. Do not use this preview as an
 untrusted network service. Use the included third-party notices when redistributing.
+
+### New in 0.1.5
+
+The embedded libraries and the Node adapter are on sQTP 0.2.1. A Native
+session no longer ends after about 10 GB when both peers have it. To send a
+large archive whose contents moved, put "--content" before the file in the
+args of sync-send and start the receiver, a sQTP CLI 0.2.1, with the same
+option: pieces are found wherever they are in the old file. The API is
+unchanged. Older peers are still served without these two.
+
+### 0.1.2 download runtime
+
+Node 22+ can import createDownloader and stageUpdate from index.mjs. Supply
+an absolute path to a trusted installed sqget 0.2.5 alongside its pinned
+sqtp binary. Existing embedded bindings keep their file ABI.
+
+For HTTP updates or repairs, omit index for a sidecar next to the source.
+Set task.index to a trusted absolute URL for an independently hosted .sqi.
+The override applies to estimates and transfers. Native, TCP and QUIC pull
+tasks use authenticated direct sessions and reject the HTTP index option.
+
+    const client = createDownloader({sqget});
+    const task = {source, output, peer, minVersion, max, root, reuse: [old], mirrors: [backup]};
+    const plan = await client.estimate(task);
+    const result = await client.receive(task);
+    const cache = await client.cache();
+    await client.trim(128 * 1024 * 1024);
+
+Use clear(id, {confirm:true}) only after approval. Full HTTP downloads
+require allowFull:true. Time-based full selection additionally requires
+preferFastest:true. Direct pull accepts routes with engine and address.
+split(file, count, directory) prepares parts. receive with mode stripe
+takes engine, endpoints, identity, peer, plan (path), output, root, max
+and optional reuse. Rust embeds the same stripe verifier.
+
+For application updates, call stageUpdate(client, {source, output, peer,
+version, installed, bytes, root, sha256, reuse:[old]}). Use authenticated
+release metadata, a trusted publisher and a new output path. Only verified
+bytes are linked into place. The app must still check its platform signature,
+install according to its own policy and persist the accepted version.

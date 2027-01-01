@@ -1,82 +1,82 @@
 {
   "schema": 1,
   "id": "sqtp-sdk",
-  "version": "0.1.1",
-  "sequence": 2026122002,
-  "tag": "sqtp-sdk-v0.1.1",
+  "version": "0.1.5",
+  "sequence": 2027010106,
+  "tag": "sqtp-sdk-v0.1.5",
   "channel": "preview",
   "files": [
     {
-      "platform": "macos-arm64",
-      "name": "sqtp-sdk-0.1.1-macos-arm64.zip",
-      "bytes": 5587358,
-      "sha256": "ef9a26eabd521db6b01722edad3220995de9b045ce014f409863529d7da7c6f7",
-      "index_sha256": "16fc529cddd03c2e2b9e01629fddf267823ea262e63e6827e256df9bfff1b903",
-      "root": "513b511cdf3f7be982b28769857f0f2a1710130a726420f9cc93c781967c973b",
-      "content_code": "KE5VCHG7H556TAVSQ5UYK7YPFILRAEYKOJSCB6OMSPDYDFT4S45Q"
-    },
-    {
-      "platform": "macos-x64",
-      "name": "sqtp-sdk-0.1.1-macos-x64.zip",
-      "bytes": 5937589,
-      "sha256": "7599381cecf6b510863edd7b18881b7271d8799a1d20a1b338b49d2d91068439",
-      "index_sha256": "a0687c374dbce74edb30e4e83e2eed8a188f1a33c44243e875795865cd749201",
-      "root": "e4dfae7c9f645f4b5bee20323b369216cb7ea802581647726678b864583d9661",
-      "content_code": "4TP247E7MRPUWW7OEAZDWNUSC3FX5KACLALEO4TGPC4GIWB5SZQQ"
-    },
-    {
-      "platform": "linux-arm64",
-      "name": "sqtp-sdk-0.1.1-linux-arm64.zip",
-      "bytes": 6260448,
-      "sha256": "932a067ff3f98563f3b506fef9b1a2c331aaac891e760c9bd78aece1bef23901",
-      "index_sha256": "51ad6ce67a62e0f90a8381351594371991b5b1bdd393d3f8852816a8c8672b71",
-      "root": "c3e9fc7190f25c4ce7a8d0ce0b4fb9d6691fb7156a45700ddcc53342bf85fbb0",
-      "content_code": "YPU7Y4MQ6JOEZZ5I2DHAWT5Z2ZUR7NYVNJCXADO4YUZUFP4F7OYA"
-    },
-    {
-      "platform": "linux-x64",
-      "name": "sqtp-sdk-0.1.1-linux-x64.zip",
-      "bytes": 6386788,
-      "sha256": "d89308b0e867fd357e7430d64940e560d081d229a4af618359d138cb5e0ab93a",
-      "index_sha256": "fb2cc3810c9f77e57e63a94679a722715af536c11788958848b464d591fc79e0",
-      "root": "33da335a70e0b758348d6b701228a9491a7332f1881deb64eaee39ebda81edc9",
-      "content_code": "GPNDGWTQ4C3VQNENNNYBEKFJJENHGMXRRAO6WZHK5Y46XWUB5XEQ"
-    },
-    {
-      "platform": "windows-x64",
-      "name": "sqtp-sdk-0.1.1-windows-x64.zip",
-      "bytes": 5167585,
-      "sha256": "176d7949922292d53cdb2c10417b5447bf96c5080452418ad65f0346ad31511a",
-      "index_sha256": "3960e446261959d893eeda5fb6bb8989307268662c7f8a4642e715c890ec6ed5",
-      "root": "196945debc1dc034c9e66ee81dd92a53a92dbe850a64bdb4bfb80fc7deba44a6",
-      "content_code": "DFUULXV4DXADJSPGN3UB3WJKKOUS3PUFBJSL3NF7XAH4PXV2ISTA"
+      "platform": "android-arm64",
+      "name": "sqtp-sdk-0.1.5-android-arm64.zip",
+      "bytes": 6133619,
+      "sha256": "07014154118358196c334783ff18bc4ddfead016b7dd5f1e9a614de356d5c21e",
+      "index_sha256": "acaa549181eee6af3b776bf497930c04ae60fa3adc9eac757ab0e14d746845b5",
+      "root": "eb9ebd8ab8d40d1273dfd46de237a7a9f937fa8f4bc2eee15b42dfd114d927b2",
+      "content_code": "5OPL3CVY2QGRE4672RW6EN5HVH4TP6UPJPBO5YK3ILP5CFGZE6ZA"
     },
     {
       "platform": "ios-arm64",
-      "name": "sqtp-sdk-0.1.1-ios-arm64.zip",
-      "bytes": 32987118,
-      "sha256": "de3c0b7b57b42fcbbb2f4812e2ad616b632a21b9bd8b2930799951f7edffed0c",
-      "index_sha256": "96fff34f37d35e49e126dbcbcd0d4dd3312280e4ac54c2867aa61a69144a43be",
-      "root": "64b0f94abe7885ccae5f83ca663443adb2af043e50ee76817a93313d51beac99",
-      "content_code": "MSYPSSV6PCC4ZLS7QPFGMNCDVWZK6BB6KDXHNAL2SMYT2UN6VSMQ"
+      "name": "sqtp-sdk-0.1.5-ios-arm64.zip",
+      "bytes": 33826800,
+      "sha256": "7ed11b15b9da37c52e8b45684b31a9cf147973cec50e1b3252a14e43b5f85567",
+      "index_sha256": "6184da10280a82e33bc11400d351d411d4948fa5b9df7c6710a04bb6c709fee3",
+      "root": "a41ca9965fe260bcfdc5a6420979b8a5596115070835365e320c0ae6fba0abf8",
+      "content_code": "UQOKTFS74JQLZ7OFUZBAS6NYUVMWCFIHBA2TMXRSBQFON65AVP4A"
     },
     {
-      "platform": "android-arm64",
-      "name": "sqtp-sdk-0.1.1-android-arm64.zip",
-      "bytes": 6099742,
-      "sha256": "b467788220d718e5c1ed45e3e639b93bc794716159ba15c1ec7b9d00dd9fd992",
-      "index_sha256": "12309a1897f936896bd951b1454766c4e4c7ba2a0131ae53fdb4b8d7e11a95c9",
-      "root": "be7d493f45b07047d977e764b1857983d6947b4b975e30e2365897d63c92e198",
-      "content_code": "XZ6USP2FWBYEPWLX45SLDBLZQPLJI62LS5PDBYRWLCL5MPES4GMA"
+      "platform": "linux-arm64",
+      "name": "sqtp-sdk-0.1.5-linux-arm64.zip",
+      "bytes": 6259349,
+      "sha256": "30bf4481e0d2b107fdc4d3bc820c788fdd4d053993d8e95a785db163c0f78388",
+      "index_sha256": "46c362d1be073ac27c1267aa774609daef3f3dc1e6585ae5f883657959906d87",
+      "root": "a89056c9e44ca87dca51846321af84c2435a604970dc8801ce4033c17f31d266",
+      "content_code": "VCIFNSPEJSUH3SSRQRRSDL4EYJBVUYCJODOIQAOOIAZ4C7ZR2JTA"
+    },
+    {
+      "platform": "linux-x64",
+      "name": "sqtp-sdk-0.1.5-linux-x64.zip",
+      "bytes": 6375311,
+      "sha256": "f480d9755f0c8817eba65e80b6a251731b23392761a7a723041dd59509a7fa93",
+      "index_sha256": "41a3f345bc7036bb7f97ad38748d8854e04557ea6ec16c3b0a6388414ef98a63",
+      "root": "7d5fac3f59cc1b6d4bc94948afa4a63767669b007c211131928680b359c280f3",
+      "content_code": "PVP2YP2ZZQNW2S6JJFEK7JFGG5TWNGYAPQQRCMMSQ2ALGWOCQDZQ"
+    },
+    {
+      "platform": "macos-arm64",
+      "name": "sqtp-sdk-0.1.5-macos-arm64.zip",
+      "bytes": 5585819,
+      "sha256": "8c0f02542bdb55df7806eae94e41f59f47c1794a5990943945853eb35543ca08",
+      "index_sha256": "9de62c881370284a991b2676e170713ffa696c29fd7263f6b1a95c36af33c35d",
+      "root": "948a2f671b86752a616b27028663e0b6dd1ce91f91d929b932970bdf38e484c1",
+      "content_code": "SSFC6ZY3QZ2SUYLLE4BIMY7AW3ORZ2I7SHMSTOJSS4F56OHEQTAQ"
+    },
+    {
+      "platform": "macos-x64",
+      "name": "sqtp-sdk-0.1.5-macos-x64.zip",
+      "bytes": 5937911,
+      "sha256": "14aa695948aa1a91888229cb470264601dae81b02d4dda817b43354095c21233",
+      "index_sha256": "43afa321a4f4147af00cc8b31f0bea01a7ea769d7411501e7f3f895152e31735",
+      "root": "0aef1a30a6693d48bb44f7400cd56a9ff110f733eb053e04d13719ad0bd490fb",
+      "content_code": "BLXRUMFGNE6URO2E65AAZVLKT7YRB5ZT5MCT4BGRG4M22C6USD5Q"
     },
     {
       "platform": "node-web",
-      "name": "sqtp-sdk-0.1.1-node-web.zip",
-      "bytes": 74638,
-      "sha256": "f2d93fe0a6b4425455a36b35b2908ef29ac93465ded52b110b675c6fca882ed4",
-      "index_sha256": "a26046456bd905302c69277597d7b3b7a845fe4f9319e3be463af984b298e065",
-      "root": "84a813fcb2bd2e3e518b13a5eea94054d0e97b985a87fd29ef419b9ea55a2424",
-      "content_code": "QSUBH7FSXUXD4UMLCOS65KKAKTIOS64YLKD72KPPIGNZ5JK2EQSA"
+      "name": "sqtp-sdk-0.1.5-node-web.zip",
+      "bytes": 80527,
+      "sha256": "e61b922625abd851ed85f7b4d502ec139d45f047e6b6b1ddf2ba8a2c79da4990",
+      "index_sha256": "38294e30bfeed3c324215c42a9796c5db752e18a93227377f3e9142155f51ecc",
+      "root": "65d7cfd5316e2d9ac48d090e0bd9bddb0224c21d5523792ca8da97b8290b6222",
+      "content_code": "MXL47VJRNYWZVRENBEHAXWN53MBCJQQ5KURXSLFI3KL3QKILMIRA"
+    },
+    {
+      "platform": "windows-x64",
+      "name": "sqtp-sdk-0.1.5-windows-x64.zip",
+      "bytes": 5174084,
+      "sha256": "ae5dd5b6020df136285124a579daaef26ce2ef49f7a335e2002c2a10cfabeb40",
+      "index_sha256": "3506cc1aa58bb6c4e92ea2f4fa4aad78af0a7d55121c97a5fa711cb682806555",
+      "root": "42656a4434a70891246e2122afb9e41212f8144746ec2368bd5941e1a953fc9c",
+      "content_code": "IJSWURBUU4EJCJDOEERK7OPECIJPQFCHI3WCG2F5LFA6DKKT7SOA"
     }
   ]
 }
