@@ -1,4 +1,4 @@
-# sQTP Indexer 0.1.0
+# sQTP Indexer 0.1.2
 
 Publisher CLI preview for controlled environments. Choose the archive for
 your processor. Extract it, then use `./sqi` on macOS or Linux, or

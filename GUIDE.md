@@ -1,4 +1,4 @@
-# sQTP CLI 0.2.0
+# sQTP CLI 0.2.1
 
 Developer preview for controlled networks. Use the ZIP for your operating
 system and processor. These are command-line programs. Run them in a
@@ -67,6 +67,25 @@ Use the same transport at both ends. Native uses UDP. TCP and QUIC are
 also available by specifying tcp or quic. Keep a backup before updating
 valuable files. A first download without a reusable base may need the
 entire file.
+
+## Update a large archive whose contents moved
+
+With `--content` both computers cut the file into pieces where its bytes say
+so and find a piece wherever it is in the old file. Use it for large
+archives that are written anew with most of their contents unchanged. Give
+it on both sides. Both need 0.2.1. Native, TCP and QUIC support it.
+
+```sh
+sqtp n-sync 127.0.0.1:8704 receiver sender/cert.der 10737418240 archive.bin --content
+```
+
+```sh
+sqtp sync-send native 127.0.0.1:8704 sender receiver/cert.der --content NEW_ARCHIVE
+```
+
+Both files are read whole, and the destination needs room for a second
+copy. An interrupted transfer starts again. Without the option a file is
+compared in blocks of a fixed size, which suits changes in place.
 
 ## Command-line downloader and repair
 
