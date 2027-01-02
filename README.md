@@ -9,7 +9,7 @@ command-line tools, SDK packages and verification files. The protocol core sourc
 
 | Tool | Package | Status |
 |---|---|---|
-| sQTP CLI | [0.2.1](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-v0.2.1) | Developer preview |
+| sQTP CLI | [0.2.6](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-v0.2.6) | Developer preview |
 | Command-line downloader and repair | [sqtp download and sqtp repair](GUIDE.md#command-line-downloader-and-repair) | Included in sQTP CLI |
 | Multi-device server | [sqtp serve](GUIDE.md#multi-device-receiver) | Included in sQTP CLI |
 | sQTP Indexer | [0.1.2](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-indexer-v0.1.2) | Developer preview |
@@ -37,13 +37,13 @@ iOS and Web are SDK integration targets only. Web helpers hand off links.
 | Linux | Intel or AMD 64-bit | linux-x64.zip |
 | Linux | ARM 64-bit | linux-arm64.zip |
 
-| Platform | sQTP CLI 0.2.1 | Indexer 0.1.2 |
+| Platform | sQTP CLI 0.2.6 | Indexer 0.1.2 |
 |---|---|---|
-| macos-arm64 | [ZIP · 6.16 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.1/sqtp-0.2.1-macos-arm64.zip) | [ZIP · 2.41 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-macos-arm64.zip) |
-| macos-x64 | [ZIP · 6.52 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.1/sqtp-0.2.1-macos-x64.zip) | [ZIP · 2.59 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-macos-x64.zip) |
-| linux-x64 | [ZIP · 6.84 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.1/sqtp-0.2.1-linux-x64.zip) | [ZIP · 2.92 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-linux-x64.zip) |
-| linux-arm64 | [ZIP · 6.80 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.1/sqtp-0.2.1-linux-arm64.zip) | [ZIP · 2.56 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-linux-arm64.zip) |
-| windows-x64 | [ZIP · 5.68 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.1/sqtp-0.2.1-windows-x64.zip) | [ZIP · 2.49 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-windows-x64.zip) |
+| macos-arm64 | [ZIP · 6.17 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.6/sqtp-0.2.6-macos-arm64.zip) | [ZIP · 2.41 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-macos-arm64.zip) |
+| macos-x64 | [ZIP · 6.53 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.6/sqtp-0.2.6-macos-x64.zip) | [ZIP · 2.59 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-macos-x64.zip) |
+| linux-x64 | [ZIP · 6.86 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.6/sqtp-0.2.6-linux-x64.zip) | [ZIP · 2.92 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-linux-x64.zip) |
+| linux-arm64 | [ZIP · 6.80 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.6/sqtp-0.2.6-linux-arm64.zip) | [ZIP · 2.56 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-linux-arm64.zip) |
+| windows-x64 | [ZIP · 5.68 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-v0.2.6/sqtp-0.2.6-windows-x64.zip) | [ZIP · 2.49 MiB](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/download/sqtp-indexer-v0.1.2/sqtp-indexer-0.1.2-windows-x64.zip) |
 
 Use the named ZIP under **Assets**. GitHub's automatic source archives contain
 only this download repository. A release marked **Pre-release** is for
