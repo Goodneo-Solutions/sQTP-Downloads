@@ -63,61 +63,61 @@
     },
     {
       "id": "sqtp-indexer",
-      "version": "0.1.2",
+      "version": "0.1.5",
       "channel": "preview",
-      "tag": "sqtp-indexer-v0.1.2",
-      "sequence": 2027010102,
+      "tag": "sqtp-indexer-v0.1.5",
+      "sequence": 2027010203,
       "files": [
         {
-          "name": "sqtp-indexer-0.1.2-macos-arm64.zip",
+          "name": "sqtp-indexer-0.1.5-macos-arm64.zip",
           "platform": "macos-arm64",
-          "bytes": 2524313,
-          "sha256": "f1af0c42573ad27e4a35cb5ffb4bc2b935b4abaddc019415dc408106fff0e65c",
-          "binary_sha256": "7db5d2d1ec5ebd83dc919a72f815f6da54ca36885fa9d8841e642f2bb893e0ec",
-          "index_sha256": "da558f243682d50ce35d7708f5c2424a2f8862ba594849e7e181b1416d6f0b9f",
-          "root": "3a3b8223511b72baa1f8c4868031244c5589734372e28da94f9d69904ed842a0"
+          "bytes": 2522741,
+          "sha256": "f1ce1d2d3df49377eb3dad3b366a9255ba97bfdc6080af0519acd405460012f2",
+          "binary_sha256": "bdd70b3e503ab6f4bb9b23c442034ff80d677eaca3fc5af6d56e0c7fca66f642",
+          "index_sha256": "f237c0baf421772b89934e9e5d35e2df28a99055aacd18dbd123ac7f1b9a10e3",
+          "root": "e9aa24b17a4e5e7bd4a4fcd141624f2208b0da94cae435d18ceabc9cd4026bcb"
         },
         {
-          "name": "sqtp-indexer-0.1.2-macos-x64.zip",
+          "name": "sqtp-indexer-0.1.5-macos-x64.zip",
           "platform": "macos-x64",
-          "bytes": 2713079,
-          "sha256": "0fdd850e87dcb2b4819d79b7fa496eb48d1efe79537b18c6101fd0f49eb75fc5",
-          "binary_sha256": "7cc2cf752f12f17c5cce6e07d4ef503b69b6a2eb6c8b711763fb0676913dacfa",
-          "index_sha256": "beb096ead3a06288404761f450392cb1971fd20b169943c4de53b0f0d9a8f7e3",
-          "root": "77a6095437b41b0d9a777815042a5ce65de0f14f1e6d9585392a982bb0735af5"
+          "bytes": 2710463,
+          "sha256": "6602ebea9487aaf2fc2abe49075b0eafc6b1f6c685b3d0bd67dd2ed0192b08c7",
+          "binary_sha256": "667fcdec0e359f99ca2070b45742d4c2470beefe6bdd07a0bd51c59d1e519c6c",
+          "index_sha256": "2ad565e7aebd5a336cecaaf79781a9eadf8d09935e6d87e17ede1f493bf80f71",
+          "root": "cfbe9f301f35333dfdd3fbb7a6f312036316f99a9c8a57f03320e37790bbf408"
         },
         {
-          "name": "sqtp-indexer-0.1.2-linux-x64.zip",
+          "name": "sqtp-indexer-0.1.5-linux-x64.zip",
           "platform": "linux-x64",
-          "bytes": 3066081,
-          "sha256": "6c4f01e9c1f6192aab711327c97cf30c169d67c835f649c0a213cbf605e0c98a",
-          "binary_sha256": "f94b4254aaa4592384554513fd188ba7ed7b8e00ea33a006d8f84f0b0da97162",
-          "index_sha256": "c63e601903cd11e981d8ffe4e6dde99f6d816d2cf621b6459c6467e382782a92",
-          "root": "0e0409326a865a43a0a7d28918ba9922895ca827c26e2b46bea87660bfeeb8a7"
+          "bytes": 3067374,
+          "sha256": "28fbaa5bbd69395dc4bbed7682e5ef6e6700b4b2342843daf0db5e99442976f0",
+          "binary_sha256": "7eb17284a484f3c3379779bd154a2ae37e7640ad337f2d3be344c2c03151184f",
+          "index_sha256": "64377dcf2905076c4e54d49aa88e1245a9280074e5934dc70beef308947e8ca3",
+          "root": "d861942f96774fe8beb0b2abc6460d1315d9805051178a5583ab49f92d2a8c5f"
         },
         {
-          "name": "sqtp-indexer-0.1.2-linux-arm64.zip",
+          "name": "sqtp-indexer-0.1.5-linux-arm64.zip",
           "platform": "linux-arm64",
-          "bytes": 2679347,
-          "sha256": "75805c4a18450f9196526c6bf78b35020cc084859777e997d33e49554f5e3066",
-          "binary_sha256": "c004b054c01a5c6d356f3e4bafb6b56dbc1c98be9ec1b155c58a515bbc51c819",
-          "index_sha256": "ff21604be2cc3f10b5794a573a2214976da778cfeb9abe496c62a33c1bb7a8c3",
-          "root": "7a9d5e5155697f7bb35058a4c205cb13e32e1f6ce2e1c467c9c5c35638dba423"
+          "bytes": 2674411,
+          "sha256": "e6bc19db55b716085d92c4b572e224d3c92045b3a0759c6d6b36fc17aff0d5a5",
+          "binary_sha256": "d5e18772048bf94c11f969553d1a1fe12e25ee81ac540a760ce26a14c685ed41",
+          "index_sha256": "ce8de2fca7a3703701f5d7f0ee0e130a2eeaf5df874ded62d4c6f86590f65b66",
+          "root": "691eaa633a083ac5682bd85254bef0d4a443b3732b464a75a8d47da0da93e7cc"
         },
         {
-          "name": "sqtp-indexer-0.1.2-windows-x64.zip",
+          "name": "sqtp-indexer-0.1.5-windows-x64.zip",
           "platform": "windows-x64",
-          "bytes": 2616110,
-          "sha256": "a67d1481f4ef80e9531c0dff3e28e60b934df8d5f2dd622d2e85247e457eb3fc",
-          "binary_sha256": "d97da96a7848303d6677f55cee3e607626b2b0ce585a935f23c92d4c68520214",
-          "index_sha256": "acf1f4820f60aa0c257996b8e35269c742edbae4d9ac9eec655c17bbe0522a2a",
-          "root": "0088b922958ba86b8789a3fc244fc7a6b8da6490470b955938479957b5f14a3b"
+          "bytes": 2614320,
+          "sha256": "35aa13662b8ea990f3fcc7ae0e01afbdd71e9bbd29227ed093db5f4bfb3636ce",
+          "binary_sha256": "e60d7bdd9c8f42dcef0a9cf07a6f01ef4372ede3496b6e356dba5f181bc64d2e",
+          "index_sha256": "67d3cbf08564683f2eb6c7a3f3cc3c21dcd205cb003462a91e8fbcf38832994d",
+          "root": "73701135b721661c46d61cbc42dfbc42fd32aa4b197ba6d46f3703faaa28a2af"
         }
       ],
       "publisher_sha3_256": "9c0cd6c0024ae993079c1c358cee0bb7fef16fdd34b66580c0d3096798652bc3",
       "documents": {
-        "GUIDE.md": "28a66e0163a7c1e9ac5d00aaa0c66ce0e3289285850cac4de041474beb39e91f",
-        "TEST-RESULTS.md": "8309336175dce77fed0f41200720cbc2bf928adae31db8fb3124d41863127251",
+        "GUIDE.md": "c3a8e0a792a09a770e9845f6492db36ee740f976cde744394c47f0100f444921",
+        "TEST-RESULTS.md": "2044843fed05dd7bb46bd484e2d94b4ba686b85f1015989273c2daa5c5d070aa",
         "publisher.der": "8f6c3a730506dc9c19f261c45c515e8ec13781419746d2242f44f1f3d1a767a8"
       }
     },
