@@ -1,12 +1,12 @@
-# sQTP SDK 0.1.5 / 开发者预览版
+# sQTP SDK 0.1.6 / 开发者预览版
 
-[Download the SDK · 下载 SDK](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-sdk-v0.1.5)
+[Download the SDK · 下载 SDK](https://github.com/Goodneo-Solutions/sQTP-Downloads/releases/tag/sqtp-sdk-v0.1.6)
 
-内置库和 Node.js 接口已升级到 sQTP 0.2.1。两端都是这个版本时，Native 单次传输不再在约 10 GB 处中断。发送端在 `sync-send` 的参数里加 `--content`、接收端（sQTP CLI 0.2.1）也加同一选项，就能按内容复用位置变动过的数据。新增 Node.js 和 Rust 的下载与更新接口，用法见下文。
+内置库已升级到 sQTP 0.2.6。对方电脑停顿几秒后，Native 传输会继续，连续 30 秒没有进展才结束。在 Windows 上，其他程序（如杀毒软件）短暂占用文件时，已完成的文件不会丢失。可与 sQTP 0.2.1 互通，接口没有变化。macOS 动态库改为通过应用自己的 @rpath 查找。发送端在 `sync-send` 的参数里加 `--content`、接收端（sQTP CLI 0.2.1 或更高版本）也加同一选项，就能按内容复用位置变动过的数据。Node.js 和 Rust 的下载与更新接口见下文。
 
 Node.js 可以先查询下载码。运行 `node examples/describe.mjs /absolute/path/to/sqtp APP-STABLE` 可在下载前核验发布者、文件名、版本、大小和传输方式。请预先配置可信发布者，并替换示例码。查询可能访问解析服务并记录防回滚版本，不会下载文件内容。接口与 0.1.1 兼容。
 
-选择与应用架构匹配的 ZIP。每份 ZIP 都有同名签名索引。请使用独立可信的发布者证书验证，最低版本为 `2027010106`。本预览版用于受控环境的集成测试。
+选择与应用架构匹配的 ZIP。每份 ZIP 都有同名签名索引。请使用独立可信的发布者证书验证，最低版本为 `2027010208`。本预览版用于受控环境的集成测试。
 
 | 应用平台 | 架构 | 接入方式 |
 |---|---|---|
@@ -15,7 +15,7 @@ Node.js 可以先查询下载码。运行 `node examples/describe.mjs /absolute/
 | macOS | Apple Silicon、Intel | 动态库、Swift、C、Python、Dart、.NET |
 | Linux | x64、ARM64 | 动态库、C、Python、Dart、.NET |
 | Windows | x64 | DLL、C、Python、Dart、.NET |
-| Node.js 22+ | 与 sQTP CLI 匹配 | 加载 index.mjs，需要另装 sQTP CLI 0.2.1 |
+| Node.js 22+ | 与 sQTP CLI 匹配 | 加载 index.mjs，需要另装 sQTP CLI 0.2.1 或更高版本 |
 | Web、React、React Native | 链接交接 | HTTPS 下载地址和 sqtp:// 唤起，需安装对应应用 |
 
 原生库提供阻塞式文件接口。请在工作线程执行。用 `init` 创建独立设备身份，私钥只保存在本机。双方通过可信渠道交换公钥证书。服务端用 `publish` 发布指定文件，客户端用 `pull` 拉取。客户端需要从可信渠道获得目标文件的根摘要。多客户端上传使用 Node.js 的 `serve` 和客户端的 `send`。不要把网络请求直接作为 SDK 参数执行。
@@ -26,8 +26,8 @@ Node.js 可以先查询下载码。运行 `node examples/describe.mjs /absolute/
 
 The SDK release contains eight ZIPs. The manifest is sdk-manifest.json.
 Use the trusted publisher certificate with the signed manifest and matching
-sidecars. The embedded libraries and the Node adapter are on sQTP 0.2.1.
-The adapter uses the separately published CLI. Apple notarization and Authenticode
+sidecars. The embedded libraries are on sQTP 0.2.6. The Node adapter was
+tested with sQTP CLI 0.2.6. It uses the separately published CLI. Apple notarization and Authenticode
 publisher signing are not included.
 
 Direct pull was tested on macOS, Linux and Windows. Android and iOS tests
@@ -37,7 +37,7 @@ links only. Flutter callers must integrate the native library with their
 platform build.
 
 
-# sQTP SDK · 0.1.5 developer preview
+# sQTP SDK · 0.1.6 developer preview
 
 For trusted applications. Use only locally configured paths, authorities,
 versions and limits. Never pass an incoming JSON object directly to a binding.
@@ -69,8 +69,8 @@ Native libraries and the browser handoff API are unchanged.
 
 ### Running transfers
 
-The Node adapter needs the sQTP CLI 0.2.1 on the same host. Use an absolute
-path and import createSqtp from index.mjs. It spawns one process per operation
+The Node adapter needs the sQTP CLI 0.2.1 or newer on the same host and was
+tested with 0.2.6. Use an absolute path and import createSqtp from index.mjs. It spawns one process per operation
 and accepts an AbortSignal. No shell, SDK daemon or sqget install is required.
 See examples/publish.mjs and examples/pull.mjs. For a long-running receiver
 use serve with address, identity, slots, max, capacity and transport (all,
@@ -113,6 +113,16 @@ Preview limitations include no embedded job cancellation, no browser UDP, and
 no compatibility guarantee for the JSON API. Do not use this preview as an
 untrusted network service. Use the included third-party notices when redistributing.
 
+### New in 0.1.6
+
+The embedded libraries are on sQTP 0.2.6. A Native transfer continues after
+the other computer stood still for several seconds and ends after 30 seconds
+without progress. On Windows a finished file is kept when another program,
+such as a virus scanner, holds it for a moment. The API is unchanged. It works
+with sQTP 0.2.1 on the other side. On macOS an app that links libsqtp.dylib
+now finds it through its own run path (@rpath). THIRD-PARTY.txt lists every package of the
+library with its licence.
+
 ### New in 0.1.5
 
 The embedded libraries and the Node adapter are on sQTP 0.2.1. A Native
@@ -125,7 +135,7 @@ unchanged. Older peers are still served without these two.
 ### 0.1.2 download runtime
 
 Node 22+ can import createDownloader and stageUpdate from index.mjs. Supply
-an absolute path to a trusted installed sqget 0.2.5 alongside its pinned
+an absolute path to a trusted installed sqget 0.2.6 alongside its pinned
 sqtp binary. Existing embedded bindings keep their file ABI.
 
 For HTTP updates or repairs, omit index for a sidecar next to the source.
